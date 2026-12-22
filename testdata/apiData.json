@@ -1,0 +1,18 @@
+{
+  "headers": {
+    "accept": "application/vnd.github+json",
+    "apiVersion": "2022-11-28"
+  },
+  "capstoneRepository": {
+    "expectedPrivate": true,
+    "expectedVisibility": "private",
+    "expectedDefaultBranch": "main",
+    "expectedDescription": "AIQE Capstone v2: GitHub UI + API automation framework using Playwright, TypeScript, AI and GitHub Actions"
+  },
+  "requiredUserFields": ["login", "id", "node_id", "html_url", "type", "public_repos", "created_at"],
+  "requiredRepositoryFields": ["id", "name", "full_name", "owner", "private", "visibility", "html_url", "default_branch", "created_at"],
+  "testRepository": {
+    "description": "Temporary repository created by AIQE capstone automation - safe to delete",
+    "private": false
+  }
+}

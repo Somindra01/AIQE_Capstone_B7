@@ -1,0 +1,20 @@
+{
+  "publicRepository": {
+    "owner": "microsoft",
+    "name": "playwright",
+    "searchKeyword": "microsoft/playwright",
+    "expectedDefaultBranch": "main",
+    "expectedVisibility": "Public",
+    "expectedTabs": ["Code", "Issues", "Pull requests", "Actions"],
+    "expectedFiles": ["README.md", "package.json"]
+  },
+  "publicProfile": {
+    "username": "octocat",
+    "displayName": "The Octocat"
+  },
+  "negative": {
+    "noMatchSearchPrefix": "zzqxv-aiqe-no-such-repo",
+    "nonExistingRepositoryName": "aiqe-this-repository-does-not-exist",
+    "notFoundTitle": "Page not found"
+  }
+}

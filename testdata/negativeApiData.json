@@ -1,0 +1,17 @@
+{
+  "nonExistingRepository": {
+    "name": "aiqe-this-repository-does-not-exist",
+    "expectedStatus": 404,
+    "expectedMessage": "Not Found"
+  },
+  "invalidToken": {
+    "description": "Clearly fake token generated at runtime – never a real credential",
+    "prefix": "github_pat_invalid_aiqe_",
+    "expectedStatus": 401,
+    "expectedMessage": "Bad credentials"
+  },
+  "noToken": {
+    "expectedStatus": 401,
+    "expectedMessage": "Requires authentication"
+  }
+}
